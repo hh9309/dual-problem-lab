@@ -1,0 +1,6 @@
+{
+  "name": "线性规划对偶理论实验室",
+  "description": "线性规划原-对偶理论交互实验室：几何拓扑联动、单纯形/对偶单纯形双向演算、影子价格与参数规划分段折线图、多维容许凸多边形、六大经典案例演播、AI智能诊断与JSON/Markdown多维研报导出。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
